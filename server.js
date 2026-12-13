@@ -150,6 +150,7 @@ function client() {
 }
 
 const html = `<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8">
+<meta name="google-site-verification" content="zpQX9NV4lwmUhAqc2idgQC-AnliguGhFuzW_Lxj_D0g" />
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>S5RGAMES</title><style>
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap');
 body{margin:0;background:#090b13;color:#f5f5fa;font-family:Cairo,sans-serif}
