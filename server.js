@@ -151,6 +151,8 @@ function client() {
 
 const html = `<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8">
 <meta name="google-site-verification" content="zpQX9NV4lwmUhAqc2idgQC-AnliguGhFuzW_Lxj_D0g" />
+<meta name="description" content="S5RGAMES دليلك لعالم الألعاب: ابحث في مئات الآلاف من ألعاب الكمبيوتر والأجهزة والجوال، وقارن أسعار ومتطلبات ألعاب الكمبيوتر.">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>S5RGAMES</title><style>
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap');
 body{margin:0;background:#090b13;color:#f5f5fa;font-family:Cairo,sans-serif}
